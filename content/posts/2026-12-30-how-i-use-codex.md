@@ -1,6 +1,6 @@
 ---
 title: "How I Use Codex"
-description: "From my phone to a Mac mini, through 73 upstream merges, a booking experiment and a game of chess."
+description: "From my phone to a Mac mini, through 73 upstream merges, a booking experiment and a voice-controlled playtest."
 date: 2026-12-30T16:00:00+05:30
 slug: how-i-use-codex
 draft: false
@@ -29,6 +29,25 @@ From December 2 to 29, I counted **213 local Codex session files across 22 activ
 <div class="cx">
 <details><summary>How I counted usage</summary><p>I read plain and compressed December session logs for that 28-day window in India. I counted files with changing usage counters, skipped repeated totals and removed duplicate observations with matching timestamps and counts. About 99% of the recorded input tokens were cached. Branches and replayed histories can overlap, so these are estimates. A session file can include many tasks or just one part of a larger job.</p></details>
 </div>
+
+## Can you launch the rocket?
+
+I had Codex build Star Paws, a game where a cat needs three stars to launch a rocket. I asked it to plant a bug. Then I had Codex send a voice command to Skydive through [BlackHole](https://github.com/ExistentialAudio/BlackHole), a virtual audio device on my Mac.
+
+> Play Star Paws in Brave. Try to launch the rocket. Type what happened in the playtest box, then stop.
+
+<figure style="max-width: min(100%, 26rem, 60vh); margin: 1.5rem auto">
+<video controls playsinline preload="none" width="1080" height="1350" style="display:block;width:100%;height:auto;border-radius:8px" poster="/codex-notes/star-paws.jpg" aria-label="Star Paws playtest before and after the fix" src="/codex-notes/star-paws.mp4">
+<track kind="captions" src="/codex-notes/star-paws.vtt" srclang="en" label="English">
+</video>
+<figcaption><a href="/codex-notes/star-paws.mp4">Watch both attempts</a> · 44 seconds, with sound</figcaption>
+</figure>
+
+Skydive tried the rocket with two stars. The game said it needed three. Then it collected the third star and got the same message. That second attempt gave Codex the clue it needed.
+
+The launch check blocked anyone with `collected <= fuel.length`. Codex read Skydive's report, changed the check to `collected < fuel.length` and replayed the same audio file. This time the cat made it to orbit.
+
+I borrowed the virtual microphone idea from [skydive-mcp](https://github.com/zaiqltd/skydive-mcp). Here's [the voice skill and Swift player](https://github.com/archit15singh/codex-skydive-voice) I used.
 
 ## What made it upstream
 
