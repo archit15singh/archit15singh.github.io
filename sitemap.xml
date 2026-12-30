@@ -2,17 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://archit15singh.github.io/posts/2026-11-20-online-migration-rollback-expires/</loc>
-    <lastmod>2026-11-20T20:10:00+05:30</lastmod>
+    <loc>https://archit15singh.github.io/tags/ai-agents/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://archit15singh.github.io/</loc>
-    <lastmod>2026-11-20T20:10:00+05:30</lastmod>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://archit15singh.github.io/categories/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/tags/codex/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/categories/engineering/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/posts/how-i-use-codex/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/tags/open-source/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/posts/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/tags/</loc>
+    <lastmod>2026-12-30T16:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://archit15singh.github.io/posts/2026-11-20-online-migration-rollback-expires/</loc>
     <lastmod>2026-11-20T20:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -27,22 +62,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>https://archit15singh.github.io/categories/engineering/</loc>
-    <lastmod>2026-11-20T20:10:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://archit15singh.github.io/posts/</loc>
-    <lastmod>2026-11-20T20:10:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>https://archit15singh.github.io/tags/reliability/</loc>
-    <lastmod>2026-11-20T20:10:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://archit15singh.github.io/tags/</loc>
     <lastmod>2026-11-20T20:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -59,11 +79,6 @@
   </url><url>
     <loc>https://archit15singh.github.io/tags/sre/</loc>
     <lastmod>2026-11-20T20:05:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://archit15singh.github.io/tags/ai-agents/</loc>
-    <lastmod>2026-11-20T20:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
