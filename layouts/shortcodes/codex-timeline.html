@@ -1,0 +1,40 @@
+{{- $weeks := hugo.Data.codex_merges -}}
+{{- $max := 1 -}}
+{{- range $weeks }}{{ $max = math.Max $max (len .items) }}{{ end -}}
+<style>
+.post-content .cx {margin:1.6em 0;border-block:1px solid var(--portfolio-rule);font-size:16px}
+.cx details+details{border-top:1px solid var(--portfolio-rule)}
+.cx summary{cursor:pointer;padding:14px 0;display:flex;align-items:center;gap:12px;font-weight:600;line-height:1.45}
+.cx summary::-webkit-details-marker{display:none}
+.cx summary:after{content:"+";margin-left:auto;color:var(--portfolio-accent);font:22px monospace}
+.cx details[open]>summary:after{content:"−"}
+.cx summary:hover,.cx summary:focus-visible{color:var(--portfolio-accent);background:var(--portfolio-surface)}
+.cx summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.cx summary .week,.cx summary b{font:14px ui-monospace,monospace}
+.cx summary b{min-width:2ch;text-align:right}
+.cx .bar{height:10px;background:var(--portfolio-surface);flex:1}
+.cx .bar i{display:block;height:100%;background:var(--portfolio-accent)}
+.cx .links{padding:0 0 14px;max-height:18rem;overflow:auto;overscroll-behavior:contain}
+.cx .links a{display:block;font-size:14px;line-height:1.5;padding:9px 6px;box-shadow:none;overflow-wrap:anywhere}
+.cx .links a:hover{text-decoration:underline}
+.cx .links strong{color:var(--portfolio-accent);display:block}
+.cx details p{padding:0 8px 12px 0;margin:0}
+.cx video{display:block;width:100%;margin-bottom:12px;background:#152720;border-radius:8px}
+.cx figcaption{padding:0 0 16px;color:var(--secondary);font-size:14px}
+.cx figure{margin:0}
+.cx .key{display:flex;justify-content:space-between;font:12px monospace;color:var(--secondary);padding:15px 0 4px;letter-spacing:.08em}
+@media(max-width:440px){.cx summary{gap:8px}.cx summary .week{font-size:12px}}
+</style>
+<div class="cx" aria-label="Upstream merges by week" role="group">
+<div class="key"><span>2026 · IST</span><span>MERGED PRs</span></div>
+{{ range $weeks }}
+<details name="merge-week">
+<summary><span class="week">{{ .week }}</span><span aria-hidden="true" class="bar"><i style="width:{{ div (mul 100 (len .items)) (int $max) }}%"></i></span><b>{{ len .items }}</b></summary>
+<div class="links" tabindex="0" role="region" aria-label="Pull requests merged {{ .week }}">
+{{ range .items }}
+<a href="{{ .url }}"><strong>{{ time.Format "02 Jan" .date }} · {{ strings.TrimPrefix "https://github.com/" .url | replaceRE "/pull/" " #" }}</strong>{{ .title }}</a>
+{{ end }}
+</div>
+</details>
+{{ end }}
+</div>
