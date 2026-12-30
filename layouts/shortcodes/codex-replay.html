@@ -1,0 +1,4 @@
+{{- $movie := resources.Get (printf "codex-notes/%s.mp4" (.Get 0)) -}}
+<details><summary>{{ .Get 1 }}</summary>
+<figure><video controls muted playsinline preload="metadata" aria-label="{{ .Get 1 }}" src="{{ $movie.RelPermalink }}"></video>
+<figcaption>{{ .Inner }} <a href="{{ $movie.RelPermalink }}">Open silent clip</a></figcaption></figure></details>

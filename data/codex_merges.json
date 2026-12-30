@@ -1,0 +1,397 @@
+[
+  {
+    "week": "21 Nov \u2013 27 Nov",
+    "items": [
+      {
+        "date": "2026-11-21",
+        "url": "https://github.com/schemathesis/schemathesis/pull/6198",
+        "title": "fix: Reject colliding CLI report paths"
+      },
+      {
+        "date": "2026-11-21",
+        "url": "https://github.com/schemathesis/schemathesis/pull/6200",
+        "title": "fix: Preserve configured paths when selecting report formats"
+      },
+      {
+        "date": "2026-11-21",
+        "url": "https://github.com/schemathesis/schemathesis/pull/6199",
+        "title": "fix: Use the selected project baseline in st run"
+      },
+      {
+        "date": "2026-11-22",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/6700",
+        "title": "docs: fix syntax in CachePolicy and ToolDef examples"
+      },
+      {
+        "date": "2026-11-22",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/6699",
+        "title": "docs: fix the parallel dataframe example import"
+      },
+      {
+        "date": "2026-11-22",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/6701",
+        "title": "docs: fix react import in handoff example"
+      },
+      {
+        "date": "2026-11-22",
+        "url": "https://github.com/jub0t/Concat/pull/866",
+        "title": "Fix SVT-AV1 initialization for average-bitrate exports"
+      },
+      {
+        "date": "2026-11-23",
+        "url": "https://github.com/kayak/pypika/pull/3573",
+        "title": "Qualify same-name GROUP BY fields in joined queries"
+      },
+      {
+        "date": "2026-11-24",
+        "url": "https://github.com/herdrdev/herdr-app/pull/1295",
+        "title": "fix: detach the agent menu shell probe from the terminal"
+      },
+      {
+        "date": "2026-11-24",
+        "url": "https://github.com/herdrdev/herdr-core/pull/363",
+        "title": "feat(cli): add a table format option to hc ls"
+      },
+      {
+        "date": "2026-11-25",
+        "url": "https://github.com/comet-ml/opik/pull/9689",
+        "title": "[issue-9688] [SDK] fix: reject non-finite chrF beta values"
+      }
+    ]
+  },
+  {
+    "week": "28 Nov \u2013 04 Dec",
+    "items": [
+      {
+        "date": "2026-11-29",
+        "url": "https://github.com/herdrdev/herdr-core/pull/350",
+        "title": "fix: preserve remote status timestamps in snapshots"
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://github.com/herdrdev/herdr-core/pull/353",
+        "title": "test: keep the sweep future token ahead of the boot clock"
+      },
+      {
+        "date": "2026-11-29",
+        "url": "https://github.com/herdrdev/herdr-core/pull/356",
+        "title": "fix: keep relay reconnect notices out of scrollback"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/promptfoo/promptfoo/pull/12561",
+        "title": "test: publish Codex lifecycle fixture PIDs atomically"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/FailproofAI/failproofai/pull/1031",
+        "title": "fix(fp): preserve bracketed units in query result columns"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/sqliteai/sqlite-vector/pull/64",
+        "title": "docs: make the SQLite Vector example runnable"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/posit-dev/py-shiny/pull/2618",
+        "title": "fix: Handle empty output in the React component template"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/rstudio/shiny/pull/4493",
+        "title": "fix(js): preserve progress between file uploads"
+      },
+      {
+        "date": "2026-11-30",
+        "url": "https://github.com/posit-dev/py-shiny/pull/2619",
+        "title": "fix: Detach cancelled module bookmark callbacks"
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://github.com/testcontainers/testcontainers-python/pull/1150",
+        "title": "fix(core): handle host bits in Docker network subnets"
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://github.com/testcontainers/testcontainers-python/pull/1151",
+        "title": "docs: install the dependencies used by the Redis quickstart"
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://github.com/testcontainers/testcontainers-python/pull/1154",
+        "title": "docs: show how to migrate PostgreSQL and Redis imports"
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://github.com/testcontainers/testcontainers-python/pull/1153",
+        "title": "test(core): isolate Docker host selection in the run test"
+      },
+      {
+        "date": "2026-12-01",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/6845",
+        "title": "fix(sentinel): show when sidecar approval requests expire"
+      },
+      {
+        "date": "2026-12-03",
+        "url": "https://github.com/superradcompany/microsandbox/pull/2251",
+        "title": "Correct local patch and snapshot support for flat roots"
+      }
+    ]
+  },
+  {
+    "week": "05 Dec \u2013 11 Dec",
+    "items": [
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3589",
+        "title": "docs: show variable-length custom function arguments"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3583",
+        "title": "Fix PostgreSQL queries emitting MySQL index hints"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3588",
+        "title": "docs: show how to filter with EXISTS criteria"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3585",
+        "title": "fix: export SnowflakeQuery from pypika"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3586",
+        "title": "docs: show how to call PostgreSQL date_trunc"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3587",
+        "title": "docs: show how to select distinct rows"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3584",
+        "title": "Document aliased subqueries as derived tables"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/kayak/pypika/pull/3593",
+        "title": "docs: show SQLite insert or replace"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://github.com/FailproofAI/failproofai/pull/1107",
+        "title": "fix(sessions): keep valid messages around malformed rows"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3602",
+        "title": "feat: support explicit null placement in ordering"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3601",
+        "title": "fix(mysql): qualify joined update assignment targets"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3590",
+        "title": "docs: show how to choose an identifier quote character"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3597",
+        "title": "fix(clickhouse): support table operands in membership predicates"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3598",
+        "title": "Add PostgreSQL FOR SHARE query support"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3591",
+        "title": "docs: share a CTE across UNION ALL queries"
+      },
+      {
+        "date": "2026-12-07",
+        "url": "https://github.com/kayak/pypika/pull/3592",
+        "title": "docs: show how to alias an existing field"
+      },
+      {
+        "date": "2026-12-08",
+        "url": "https://github.com/cedar-policy/cedar/pull/2746",
+        "title": "Upgrade LALRPOP with the Windows cross-compilation fix"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://github.com/promptfoo/promptfoo/pull/12535",
+        "title": "fix(eval): honor write settings from the selected config"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://github.com/promptfoo/promptfoo/pull/12882",
+        "title": "docs(site): cover limiting conditions in cross-lingual RAG"
+      },
+      {
+        "date": "2026-12-10",
+        "url": "https://github.com/promptfoo/promptfoo/pull/12534",
+        "title": "fix(eval): honor configured output paths"
+      }
+    ]
+  },
+  {
+    "week": "12 Dec \u2013 18 Dec",
+    "items": [
+      {
+        "date": "2026-12-14",
+        "url": "https://github.com/cedar-policy/cedar/pull/2768",
+        "title": "fix: update yanked serde lockfile entries"
+      }
+    ]
+  },
+  {
+    "week": "19 Dec \u2013 25 Dec",
+    "items": [
+      {
+        "date": "2026-12-23",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8680",
+        "title": "4.x: Snapshot allocation tracing during CompletionStageDisposable creation"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8681",
+        "title": "4.x: Release replay owners after terminal delivery"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8682",
+        "title": "4.x: Release connectable replay handles after terminal delivery"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/Leaflet/Leaflet/pull/10762",
+        "title": "Test polygon center precision for a rotated square far from the projection origin"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8683",
+        "title": "4.x: Release cache nodes and multicaster on consumer cancellation"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/usememos/memos/pull/6873",
+        "title": "fix(web): show a message in place for unavailable memo share links"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/gin-gonic/gin/pull/5013",
+        "title": "docs(context): show when to call Next in middleware"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/gin-gonic/gin/pull/5008",
+        "title": "docs(test): show how to set up a request for redirects with CreateTestContext"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/gin-gonic/gin/pull/5014",
+        "title": "docs(context): show how to bind custom dates from query parameters and JSON"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8685",
+        "title": "4.x: Deliver Flowable.replay terminal signals without extra demand"
+      },
+      {
+        "date": "2026-12-24",
+        "url": "https://github.com/ReactiveX/RxJava/pull/8687",
+        "title": "4.x: Release cached errors from terminated cache handles"
+      },
+      {
+        "date": "2026-12-25",
+        "url": "https://github.com/openclaw/openclaw/pull/231790",
+        "title": "fix: keep the Gateway running when an update cannot restart it after a Node upgrade"
+      },
+      {
+        "date": "2026-12-25",
+        "url": "https://github.com/Leaflet/Leaflet/pull/10767",
+        "title": "Keep the viewport inside solid maxBounds while dragging"
+      },
+      {
+        "date": "2026-12-25",
+        "url": "https://github.com/Leaflet/Leaflet/pull/10768",
+        "title": "Let a popup shrink when its content gets shorter after reaching maxHeight"
+      }
+    ]
+  },
+  {
+    "week": "26 Dec \u2013 30 Dec",
+    "items": [
+      {
+        "date": "2026-12-27",
+        "url": "https://github.com/chartjs/Chart.js/pull/12727",
+        "title": "docs: distinguish scale and dataset clipping"
+      },
+      {
+        "date": "2026-12-28",
+        "url": "https://github.com/huggingface/sentence-transformers/pull/4796",
+        "title": "Show progress during pairwise scoring in paraphrase mining"
+      },
+      {
+        "date": "2026-12-28",
+        "url": "https://github.com/herdrdev/herdr-core/pull/631",
+        "title": "fix: keep the remote address in live terminal removal hints"
+      },
+      {
+        "date": "2026-12-28",
+        "url": "https://github.com/chartjs/Chart.js/pull/12721",
+        "title": "Skip unchanged canvas dimension writes during initialization"
+      },
+      {
+        "date": "2026-12-29",
+        "url": "https://github.com/chartjs/Chart.js/pull/12729",
+        "title": "fix: clear stale point hover when rolling data under a stationary pointer"
+      },
+      {
+        "date": "2026-12-29",
+        "url": "https://github.com/transact-rs/sqlx/pull/4614",
+        "title": "Use Cargo resolver 3 to keep fresh SQLx CLI builds compatible with Rust 1.94"
+      },
+      {
+        "date": "2026-12-29",
+        "url": "https://github.com/apache/opendal/pull/10500",
+        "title": "feat(services/gcs): resume native listings from checkpoints"
+      },
+      {
+        "date": "2026-12-29",
+        "url": "https://github.com/apache/opendal/pull/10539",
+        "title": "feat(bindings/swift): support conditional stat and checksum metadata"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://github.com/sveltejs/svelte/pull/19959",
+        "title": "docs: explain how to use getters and setters with bind:group"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://github.com/sveltejs/svelte/pull/19982",
+        "title": "fix: type window error handlers with ErrorEvent"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://github.com/WebAssembly/wabt/pull/2978",
+        "title": "Test arithmetic feature flags across binary tools"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://github.com/psf/black/pull/6034",
+        "title": "Reduce backtracking overhead when parsing soft keywords"
+      }
+    ]
+  }
+]
