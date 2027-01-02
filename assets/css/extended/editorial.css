@@ -12,6 +12,9 @@ body.list:has(.editorial-home) {background:var(--theme);}
 .main:has(.editorial-home) {max-width:936px;}
 .eyebrow {font:11px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--portfolio-accent);}
 .editorial-home {display:block;min-height:0;margin:38px 0 0;}
+.profile-photos {margin-bottom:20px;}
+.profile-cover {display:block;width:100%;height:auto;border-radius:5px;}
+.profile-portrait {position:relative;width:clamp(80px,14%,120px);height:auto;margin:-7% 0 0 4%;border:4px solid var(--theme);border-radius:50%;}
 .workshop-intro {max-width:680px;margin-bottom:46px;}
 .workshop-intro h1 {font:normal clamp(42px,6vw,60px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:14px 0 20px;}
 .intro-lead {font-size:22px;line-height:1.4;margin-bottom:12px;}
