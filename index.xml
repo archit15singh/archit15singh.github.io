@@ -244,11 +244,19 @@
     </item>
     
     <item>
+      <title>Open source</title>
+      <link>https://archit15singh.github.io/open-source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://archit15singh.github.io/open-source/</guid>
+      <description>81 merged pull requests across 31 repositories. Four examples of how review changed the patch.</description>
+    </item>
+    
+    <item>
       <title>Projects</title>
       <link>https://archit15singh.github.io/projects/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://archit15singh.github.io/projects/</guid>
-      <description>Lorevell, Luffy, FootagePilot and other original systems. Code and engineering notes by Archit Singh.</description>
+      <description>Agent Delivery Loop, Lorevell, Afterclick and other independent projects. Code and engineering notes by Archit Singh.</description>
     </item>
     
     <item>

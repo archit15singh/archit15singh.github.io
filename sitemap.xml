@@ -400,6 +400,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>https://archit15singh.github.io/open-source/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>https://archit15singh.github.io/projects/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
