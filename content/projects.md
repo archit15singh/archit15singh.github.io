@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Lorevell, Luffy, FootagePilot and other original systems. Code and engineering notes by Archit Singh."
+description: "Agent Delivery Loop, Lorevell, Afterclick and other independent projects. Code and engineering notes by Archit Singh."
 url: "/projects/"
 showToc: true
 comments: false
@@ -11,6 +11,12 @@ ShowPostNavLinks: false
 ---
 
 These projects explore how agents retain context, execute tools and expose enough information to investigate a failure. Each has source code and a longer account of its design.
+
+## Agent Delivery Loop (ADL) {#adl}
+
+I built [ADL](https://github.com/archit15singh/autonomous-delivery-loop) to keep work moving when a code review arrives after the original Codex session ends. It tracks the current patch, its CI results and what the reviewer asked for.
+
+[See four changes that came out of review](/open-source/) · [Watch a recorded CI replay](https://github.com/archit15singh/autonomous-delivery-loop#delivery-proof)
 
 <span id="memori--flagship"></span>
 
@@ -27,6 +33,18 @@ The current repository documents the breaking 2.0 interface and installation fro
 - [Operational details and limits](https://github.com/archit15singh/lorevell/blob/main/docs/v2.md)
 - Earlier Memori design: [Architecture decisions](/posts/2026-03-24-memori-architecture/) · [Retrieval design](/posts/2026-04-10-memori-recursive-design/) · [Designing the CLI](/posts/2026-02-28-designing-cli-tools-for-ai-agents/)
 - [PyCon India talk](/speaking/)
+
+## Afterclick {#afterclick}
+
+If a booking page times out, did the reservation go through? In [40 Codex trials on a simulated booking site](https://github.com/archit15singh/afterclick), all four failures were missed bookings. When the timeout happened before saving, asking the agent to verify the outcome improved success from 1/5 to 5/5.
+
+## ProofBench {#proofbench}
+
+[ProofBench](https://github.com/archit15singh/proofbench) tests whether agents can repair a failed proof given verifier feedback. The study includes 100 tasks, paired results and replay instructions.
+
+## Backstory {#backstory}
+
+[Backstory](https://github.com/archit15singh/backstory) searches local Codex and Claude Code conversations for the messages behind a decision so I can check why I made it.
 
 ## Luffy
 

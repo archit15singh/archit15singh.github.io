@@ -27,6 +27,8 @@ Lorevell (formerly Memori), local knowledge, retrieval, continuity and evaluatio
 
 ## 2 · Reliable agent systems
 
+[Afterclick](/projects/#afterclick) tests recovery after a booking timeout. [ProofBench](/projects/#proofbench) tests repair after verifier feedback. [ADL](/open-source/) tracks what happens after a maintainer reviews a patch.
+
 Luffy, tool design, control planes, observability, failure modes.
 
 - [Designing CLI tools for AI agents](/posts/2026-02-28-designing-cli-tools-for-ai-agents/)
@@ -39,12 +41,12 @@ Luffy, tool design, control planes, observability, failure modes.
 
 Agent attacks, fraud, identity, social engineering, behavioral security.
 
-The contributions below address execution behavior, false positives and argument handling in security tools. They sit alongside my writing on the browser’s role in granting access to data and devices.
+The investigations below (status as of January 3, 2027) address execution behavior, false positives and argument handling in security tools. They sit alongside my writing on the browser’s role in granting access to data and devices.
 
 - [The Browser Is the New Operating System](/posts/2026-10-07-the-browser-is-the-new-operating-system/) examines the browser as the capability broker for identity, data, devices, and isolation.
-- [Potential Proxy Execution Via SetupUGC](https://github.com/SigmaHQ/sigma/issues/6153) ([rule](https://github.com/SigmaHQ/sigma/pull/6152)). `setupugc.exe` as a signed LOLBin on Windows 10/11 and Server 2025.
-- [Exclude Kea DHCP from CAP_NET_RAW](https://github.com/elastic/detection-rules/pull/6468). The building block was firing on a legitimate `/usr/sbin/kea-dhcp4`.
-- [AWS discard_regex values with spaces](https://github.com/wazuh/wazuh/pull/37849). Unquoted Security Hub values split as extra arguments.
+- [Open PR · Potential Proxy Execution Via SetupUGC](https://github.com/SigmaHQ/sigma/issues/6153) ([rule](https://github.com/SigmaHQ/sigma/pull/6152)). `setupugc.exe` as a signed LOLBin on Windows 10/11 and Server 2025.
+- [Closed without merge · Exclude Kea DHCP from CAP_NET_RAW](https://github.com/elastic/detection-rules/pull/6468). The building block was firing on a legitimate `/usr/sbin/kea-dhcp4`.
+- [Closed without merge · AWS discard_regex values with spaces](https://github.com/wazuh/wazuh/pull/37849). Unquoted Security Hub values split as extra arguments.
 
 ## 4 · AI-native software engineering
 
